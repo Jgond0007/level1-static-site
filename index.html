@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jyotiraditya Gond — Web Developer</title>
+<meta name="description" content="Portfolio homepage of Jyotiraditya Gond, a full-stack web developer and CS student building MERN applications and exploring AI/ML.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <span class="nav__brand">jyotiraditya<span>.dev</span></span>
+  <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <ul class="nav__links">
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <span class="eyebrow">// full-stack developer</span>
+        <h1>I build web apps the way I solve graph problems —<br>node by node, edge by edge.</h1>
+        <p class="lede">CS undergrad focused on the MERN stack, with a habit of debugging things properly — from Dijkstra's algorithm to production JWT auth bugs.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="about.html">About me</a>
+          <a class="btn btn--ghost" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+      <div>
+        <svg class="graph-svg" viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a graph network of connected nodes">
+          <path class="edge" d="M60,50 L160,40" />
+          <path class="edge" d="M160,40 L250,80" />
+          <path class="edge" d="M60,50 L90,150" />
+          <path class="edge" d="M90,150 L200,180" />
+          <path class="edge" d="M160,40 L200,180" />
+          <path class="edge" d="M200,180 L250,80" />
+          <circle class="node" cx="60" cy="50" r="9" />
+          <circle class="node" cx="160" cy="40" r="9" />
+          <circle class="node node-fill" cx="250" cy="80" r="11" />
+          <circle class="node" cx="90" cy="150" r="9" />
+          <circle class="node" cx="200" cy="180" r="9" />
+          <text x="40" y="35">A</text>
+          <text x="140" y="25">B</text>
+          <text x="262" y="75">target</text>
+          <text x="70" y="170">D</text>
+          <text x="182" y="200">E</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">recent work</span>
+      <h2>A few things I've shipped</h2>
+      <div class="card-grid">
+        <div class="card">
+          <span class="tag">MERN · role-based auth</span>
+          <h3>NEETConnect</h3>
+          <p>A mentorship platform connecting NEET aspirants with doctor-mentors — aspirant, mentor, and admin dashboards with JWT auth.</p>
+        </div>
+        <div class="card">
+          <span class="tag">React · Express · MongoDB</span>
+          <h3>Career Compass</h3>
+          <p>Career guidance platform with an interest-based quiz, path browser, and a resume builder with PDF export.</p>
+        </div>
+        <div class="card">
+          <span class="tag">React · multi-panel</span>
+          <h3>AI Workshop</h3>
+          <p>An in-progress multi-panel workspace for interacting with image, video, script, code, and music AI tools side by side.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Jyotiraditya Gond</span>
+    <span>MMMUT, Gorakhpur</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

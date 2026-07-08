@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Jyotiraditya Gond</title>
+<meta name="description" content="Get in touch with Jyotiraditya Gond.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <span class="nav__brand">jyotiraditya<span>.dev</span></span>
+  <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <ul class="nav__links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" aria-current="page">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section class="hero" style="padding-top: 3.5rem;">
+    <div class="wrap">
+      <span class="eyebrow">// contact</span>
+      <h1 style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Reach out.</h1>
+      <p class="lede">Open to internship opportunities and collaboration on web and AI/ML projects.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow">details</span>
+        <div class="info-row"><span class="k">Email</span><span class="v">jgond0007@gmail.com</span></div>
+        <div class="info-row"><span class="k">GitHub</span><span class="v">github.com/Jgond0007</span></div>
+        <div class="info-row"><span class="k">Location</span><span class="v">Gorakhpur, Uttar Pradesh, India</span></div>
+        <div class="info-row"><span class="k">Status</span><span class="v">Open to internships</span></div>
+      </div>
+
+      <div>
+        <span class="eyebrow">send a message</span>
+        <form id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send message</button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Jyotiraditya Gond</span>
+    <span>MMMUT, Gorakhpur</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Minimal client-side handling so the form gives feedback (no backend on this static page)
+  document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    document.getElementById('form-note').textContent =
+      "This is a static demo form — no message was actually sent.";
+  });
+</script>
+</body>
+</html>
